@@ -17,7 +17,7 @@ const Header = () => {
     <Box sx={{ flexGrow: 1, display: 'flex' }}>
       <AppBar
         position="static"
-        sx={{                             
+        sx={{
           background: 'transparent',
           boxShadow: 'none',
         }}
@@ -29,7 +29,7 @@ const Header = () => {
             )}
           </IconButton>
 
-          <Box                             
+          <Box
             component="div"
             sx={{
               display: 'flex',
@@ -41,7 +41,7 @@ const Header = () => {
             <Link to={'/'} style={{ textDecoration: 'none' }}>
               <Typography
                 variant="h6"
-                component="div"
+                component="h1"
                 sx={{
                   mr: '50%',
                   color: mode === 'light' ? '#000' : '#fff',
@@ -53,9 +53,7 @@ const Header = () => {
             </Link>
 
             <IconButton
-              onClick={() =>
-                setMode(prev => (prev === 'light' ? 'dark' : 'light'))  // ✅ simplified toggle
-              }
+              onClick={() => setMode(prev => (prev === 'light' ? 'dark' : 'light'))}
             >
               {mode === 'light' ? <LightModeIcon /> : <DarkModeIcon />}
             </IconButton>

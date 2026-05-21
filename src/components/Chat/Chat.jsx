@@ -42,21 +42,25 @@ const Chat = ({ generateResponse, setScroll, chat, clearChat }) => {
                     }}
                 >
                     <TextField
-                        placeholder="Message Bot AI..."
+                        slotProps={{
+                            input: {
+                                placeholder: 'Message Bot AI...',
+                                ref: inputRef,
+                                sx: {
+                                    fontSize: { xs: 12, md: 16 },
+                                    paddingLeft: { xs: 1, md: 2 },
+                                    paddingRight: { xs: 1, md: 2 },
+                                },
+                            },
+                        }}
                         sx={{
                             flex: 1,
                             bgcolor: 'primary.light',
                             borderRadius: 1,
-                            '& input': {
-                                fontSize: { xs: 12, md: 16 },
-                                paddingLeft: { xs: 1, md: 2 },
-                                paddingRight: { xs: 1, md: 2 },
-                            },
                         }}
                         value={input}
                         onChange={(e) => setInput(e.target.value)}
                         required
-                        inputRef={inputRef}
                     />
                     <Button
                         variant="contained"
