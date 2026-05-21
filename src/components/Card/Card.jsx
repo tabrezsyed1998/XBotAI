@@ -53,7 +53,9 @@ const Card = ({ details, showFeedbackModal, updateChat, setSelectedChatId, readO
       />
       <Box>
         <Typography
+          component="span"
           sx={{
+            display: 'block',
             fontWeight: 700,
             fontSize: { xs: 14, md: 16 },
           }}

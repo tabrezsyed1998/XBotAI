@@ -1,5 +1,10 @@
 [
     {
+      "id": 0,
+      "question": "Hi, what is the weather?",
+      "response": "I don't have access to live weather data, but you can check a weather app or website for current conditions in your area."
+    },
+    {
       "id": 1,
       "question": "What's the difference between GET and POST requests?",
       "response": "GET requests are used to retrieve data from the server, and are visible in the URL. POST requests are used to send data to the server to create/update resources, and the data is included in the body of the request, not visible in the URL."
